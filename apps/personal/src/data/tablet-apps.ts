@@ -4,6 +4,9 @@ export type TabletAppId =
   | "environmental"
   | "creative"
   | "ergo"
+  | "homeworld"
+  | "pokepocket"
+  | "gardengoods"
   | "co2t"
   | "fishfight"
   | "microbe"
@@ -35,6 +38,7 @@ export type TabletApp = {
 
 const ergo = projects.find((p) => p.slug === "ergo-games");
 const co2t = projects.find((p) => p.slug === "co2t-platform");
+const summaryOf = (slug: string) => projects.find((p) => p.slug === slug)?.summary ?? "";
 
 /** Springboard page order — practice paths first, then shipped projects, then studio tools. */
 export const tabletAppCategories = [
@@ -86,15 +90,54 @@ export const tabletApps: TabletApp[] = [
     id: "ergo",
     name: "ERGO",
     domain: "ergo.games",
-    tagline: "Local/online multiplayer indie games",
+    tagline: "One console. Any screen.",
     description:
       ergo?.summary ??
-      "A browser-based console for independent web games with local/online multiplayer, a game marketplace with a private ownership model, and human-centered UX for players and creators.",
+      "A personal game console in your browser. Eight live games, no app or account needed, and phones work as controllers when a TV or computer is the big screen.",
     href: "https://ergo.games",
     iconBg: "linear-gradient(145deg, #1a1035 0%, #4a2d8a 55%, #8c5cc7 100%)",
     iconAccent: "#c9a0ff",
     inDevice: true,
     projectSlug: "ergo-games",
+    category: "projects",
+  },
+  {
+    id: "pokepocket",
+    name: "PokePocket",
+    domain: "pokepocket.cards",
+    tagline: "Collectors together",
+    description: summaryOf("pokepocket"),
+    href: "https://pokepocket.cards",
+    iconBg: "linear-gradient(145deg, #5c0f12 0%, #b3171c 55%, #e5383b 100%)",
+    iconAccent: "#ffe3e3",
+    inDevice: true,
+    projectSlug: "pokepocket",
+    category: "projects",
+  },
+  {
+    id: "gardengoods",
+    name: "GardenGoods",
+    domain: "GardenGoods.food",
+    tagline: "Little greens. Big character.",
+    description: summaryOf("gardengoods"),
+    href: "https://gardengoods.food",
+    iconBg: "linear-gradient(145deg, #0f3d26 0%, #1f6b3f 55%, #7fb069 100%)",
+    iconAccent: "#e6f4d7",
+    inDevice: true,
+    projectSlug: "gardengoods",
+    category: "projects",
+  },
+  {
+    id: "homeworld",
+    name: "Homeworld Labs",
+    domain: "HomeworldLabs.com",
+    tagline: "Bigger impact. Less cost. Less waste.",
+    description: summaryOf("homeworld-labs"),
+    href: "https://homeworldlabs.com",
+    iconBg: "linear-gradient(145deg, #12281f 0%, #24493a 55%, #b08d4f 100%)",
+    iconAccent: "#f3ead6",
+    inDevice: true,
+    projectSlug: "homeworld-labs",
     category: "projects",
   },
   {
@@ -115,12 +158,12 @@ export const tabletApps: TabletApp[] = [
   },
   {
     id: "fishfight",
-    name: "Fish Fight",
-    domain: "fishFight.app",
-    tagline: "Ocean conservation game",
+    name: "FishFight",
+    domain: "ERGO.games",
+    tagline: "Magical monster fish, alien sea",
     description:
-      "A playful ocean conservation experience — navigate currents, protect habitats, and rally players around real-world marine stewardship through accessible web gameplay.",
-    href: "https://fishfight.app",
+      "Hunt monstrous, magical fish on an endless alien sea. Catch and breed them, then send your best into the arena. Play right away as a guest.",
+    href: "https://ergo.games/play/fishfight",
     iconBg: "linear-gradient(145deg, #0a1a2e 0%, #1a4a7a 45%, #2d8fd4 100%)",
     iconAccent: "#7ec8ff",
     inDevice: true,

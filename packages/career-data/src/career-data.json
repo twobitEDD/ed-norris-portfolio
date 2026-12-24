@@ -47,8 +47,8 @@
     {
       "id": "tl-2bit",
       "era": "2bit Entertainment",
-      "title": "Planet's Core, Fish Fight, ERGnomes & PokePocket",
-      "summary": "Operational indie studio 2012–2014 developing Planet's Core (did not ship), military simulation software at Hatalom Systems (2014), then later catalog releases — Fish Fight, ERGnomes, and PokePocket — alongside agency contracts. Studio paused 2014–2018 for teaching and humanities. Re-established in 2018 as agency-backed software production for Google (via Uncorked), Dell, Washington University, and other clients.",
+      "title": "Planet's Core, FishFight, ERGnomes & PokePocket",
+      "summary": "Operational indie studio 2012–2014 developing Planet's Core (did not ship), military simulation software at Hatalom Systems (2014), then later catalog releases — FishFight, ERGnomes, and PokePocket — alongside agency contracts. Studio paused 2014–2018 for teaching and humanities. Re-established in 2018 as agency-backed software production for Google (via Uncorked), Dell, Washington University, and other clients.",
       "start": "2012",
       "end": "2026",
       "tags": ["games", "creative-technology", "software"]
@@ -105,11 +105,11 @@
       "title": "2bit Entertainment",
       "start": "2012",
       "end": "2026",
-      "summary": "Indie game studio (Planet's Core, Fish Fight, ERGnomes, PokePocket) and software production business (2018–2026).",
+      "summary": "Indie game studio (Planet's Core, FishFight, ERGnomes, PokePocket) and software production business (2018–2026).",
       "actions": [
         "Founded operational indie studio and developed Planet's Core (2012–2014; did not ship).",
         "Built proprietary military simulation software at Hatalom Systems (2014) as 2bit software production work.",
-        "Built Fish Fight (fishFight.app), ERGnomes.io, and PokePocket alongside agency contracts.",
+        "Built FishFight, ERGnomes.io, and PokePocket alongside agency contracts.",
         "Re-established in 2018 as agency-backed software production for Google (via Uncorked), Dell, Washington University, and other clients."
       ],
       "outcomes": [
@@ -146,20 +146,20 @@
     {
       "id": "proj-fish-fight",
       "type": "project",
-      "title": "Fish Fight",
+      "title": "FishFight",
       "start": "2023",
       "end": null,
-      "summary": "Ocean conservation web game from 2bit at fishFight.app.",
+      "summary": "Began as a 2bit ocean web game, now live on ERGO.games.",
       "actions": [
-        "Creative direction and development for accessible ocean-conservation gameplay.",
-        "Web-first delivery with real-world marine stewardship hooks."
+        "Creative direction and development for catching, breeding, and battling monster fish.",
+        "Plays in the browser as a guest, solo or with friends."
       ],
       "outcomes": [
-        "Live conservation game experience at fishFight.app."
+        "Live game on ERGO.games."
       ],
-      "tags": ["games", "environmental"],
-      "skills": ["game design", "web games", "conservation storytelling"],
-      "industries": ["entertainment", "climate"],
+      "tags": ["games"],
+      "skills": ["game design", "web games"],
+      "industries": ["entertainment"],
       "visibility": "public",
       "featured": false,
       "map": { "x": 58, "y": 18, "tone": "game" }
@@ -191,17 +191,17 @@
       "title": "PokePocket",
       "start": "2022",
       "end": null,
-      "summary": "Pocket-format casual game experiments from 2bit Entertainment.",
+      "summary": "A home for Pokémon card collectors, started at 2bit Entertainment and now run by Homeworld Labs.",
       "actions": [
-        "Creative direction and rapid prototyping for accessible pocket-sized play sessions.",
-        "Human-centered UX — easy to pick up, satisfying to master."
+        "Product design for a storefront built on scans of the exact card.",
+        "Collector profiles, digital binders, and an events calendar."
       ],
       "outcomes": [
-        "Ongoing pocket-format game experiments in the 2bit studio catalog."
+        "Card storefront with scans of the exact card, priced against recent sales."
       ],
-      "tags": ["games"],
-      "skills": ["game design", "mobile games", "rapid prototyping"],
-      "industries": ["entertainment"],
+      "tags": ["software", "marketing"],
+      "skills": ["product design", "e-commerce", "marketplaces"],
+      "industries": ["collectibles", "commerce"],
       "visibility": "public",
       "featured": false,
       "map": { "x": 60, "y": 16, "tone": "game" }
@@ -300,13 +300,13 @@
       "title": "ERGO.games",
       "start": "2024",
       "end": null,
-      "summary": "A browser-based console for independent web games with local/online multiplayer.",
+      "summary": "A personal game console in your browser, with eight live games and phones as controllers.",
       "actions": [
         "Designed platform strategy and product architecture for a human-centered game hub.",
-        "Built Next.js experiences and a game marketplace with a private ownership model."
+        "Built the browser console, shared rooms, and phone controllers."
       ],
       "outcomes": [
-        "Created a scalable foundation for indie web games and interactive entertainment."
+        "Eight live games, with more playable as early access demos."
       ],
       "tags": ["games", "platform", "software"],
       "skills": ["product design", "Next.js", "platform strategy"],

@@ -258,6 +258,8 @@ const detailSlots: Record<string, { col: number; row: number }> = {
 
   // Projects (southeast)
   "project-ergo": { col: 4, row: 5 },
+  "project-pokepocket": { col: 2, row: 8 },
+  "project-gardengoods": { col: 0, row: 8 },
   "project-fish-fight": { col: 5, row: 6 },
   "project-ergnomes": { col: 6, row: 6 },
   "project-carbon": { col: 3, row: 6 },

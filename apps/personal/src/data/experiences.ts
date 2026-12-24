@@ -12,10 +12,11 @@ export const experiences: Experience[] = [
     details: [
       "Build and run ERGO.games, PokePocket, and the Big E's Garden Goods storefront.",
       "Take on brand, marketing, software, and AI systems projects for clients, from first brief to launch.",
+      "Host the Cottage Industry Innovation Hub, free tech sessions for local small businesses starting January 2027.",
     ],
     disciplines: ["software", "marketing", "operations", "games", "environment"],
     skills: ["product leadership", "software production", "brand design", "AI systems"],
-    projects: ["proj-ergo", "proj-pokepocket"],
+    projects: ["proj-ergo", "proj-pokepocket", "proj-gardengoods", "proj-homeworld-labs"],
     featured: true,
   },
   {

@@ -11,6 +11,9 @@ import {
   ExternalLink,
   Fish,
   Gamepad2,
+  Building2,
+  GalleryHorizontalEnd,
+  Sprout,
   GitBranch,
   History,
   Leaf,
@@ -100,6 +103,39 @@ function AppIcon({ app, imageSizes = "56px" }: { app: TabletApp; imageSizes?: st
         style={{ background: app.iconBg }}
       >
         <Fish className="h-[44%] w-[44%]" style={{ color: app.iconAccent }} strokeWidth={1.75} />
+      </div>
+    );
+  }
+
+  if (app.id === "pokepocket") {
+    return (
+      <div
+        className="flex h-full w-full items-center justify-center rounded-[22%] shadow-inner"
+        style={{ background: app.iconBg }}
+      >
+        <GalleryHorizontalEnd className="h-[44%] w-[44%]" style={{ color: app.iconAccent }} strokeWidth={1.75} />
+      </div>
+    );
+  }
+
+  if (app.id === "gardengoods") {
+    return (
+      <div
+        className="flex h-full w-full items-center justify-center rounded-[22%] shadow-inner"
+        style={{ background: app.iconBg }}
+      >
+        <Sprout className="h-[44%] w-[44%]" style={{ color: app.iconAccent }} strokeWidth={1.75} />
+      </div>
+    );
+  }
+
+  if (app.id === "homeworld") {
+    return (
+      <div
+        className="flex h-full w-full items-center justify-center rounded-[22%] shadow-inner"
+        style={{ background: app.iconBg }}
+      >
+        <Building2 className="h-[44%] w-[44%]" style={{ color: app.iconAccent }} strokeWidth={1.75} />
       </div>
     );
   }

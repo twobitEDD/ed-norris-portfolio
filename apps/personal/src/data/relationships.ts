@@ -360,9 +360,9 @@ export const graphNodes: GraphNode[] = [
     description:
       "My full-time studio in Cottage Grove, Oregon — brand, marketing, software, and AI systems.",
     connectionNarrative:
-      "Client projects alongside our own products: ERGO.games, PokePocket, and the Big E's Garden Goods storefront.",
+      "Client projects alongside our own ERGO.games and PokePocket, plus the storefront for Big E's Garden Goods.",
     image: "/career/homeworld-labs.webp",
-    imageAlt: "The Homeworld Labs building in Cottage Grove, Oregon",
+    imageAlt: "The Homeworld Labs studio in Cottage Grove, Oregon",
   },
 
   // —— Companies & projects ——
@@ -373,9 +373,9 @@ export const graphNodes: GraphNode[] = [
     disciplines: ["games", "marketing"],
     period: "2012 – 2014 · 2018 – 2026",
     description:
-      "Indie game studio (Planet's Core, Fish Fight, ERGnomes, PokePocket) and software production business — games, interactive experiences, and agency-backed client work.",
+      "Indie game studio (Planet's Core, FishFight, ERGnomes, and the first PokePocket) and software production business — games, interactive experiences, and agency-backed client work.",
     connectionNarrative:
-      "Operational 2012–2014 developing Planet's Core (did not ship); catalog grew with Fish Fight, ERGnomes, and PokePocket. Re-established in 2018 with contract engagements through Nice Touch, Uncorked, and others for Google, Dell, Washington University, and additional clients.",
+      "Operational 2012–2014 developing Planet's Core (did not ship); catalog grew with FishFight, ERGnomes, and PokePocket. Re-established in 2018 with contract engagements through Nice Touch, Uncorked, and others for Google, Dell, Washington University, and additional clients.",
   },
   {
     id: "company-co2t",
@@ -396,16 +396,34 @@ export const graphNodes: GraphNode[] = [
     label: "ERGO.games",
     disciplines: ["games", "software"],
     period: "2024 – Present",
-    description: "Browser-based indie game hub and platform.",
+    description: "A personal game console in your browser, with eight live games and phones as controllers.",
     projectId: "proj-ergo",
+  },
+  {
+    id: "project-pokepocket",
+    type: "project",
+    label: "PokePocket",
+    disciplines: ["software", "marketing"],
+    period: "2022 – Present",
+    description: "A home for Pokémon card collectors: scans of the exact card, priced against recent sales.",
+    projectId: "proj-pokepocket",
+  },
+  {
+    id: "project-gardengoods",
+    type: "project",
+    label: "Big E's Garden Goods",
+    disciplines: ["marketing", "software", "operations"],
+    period: "2026 – Present",
+    description: "Greenhouse-grown sprouts from Creswell, Oregon, sold online and in local stores.",
+    projectId: "proj-gardengoods",
   },
   {
     id: "project-fish-fight",
     type: "project",
-    label: "Fish Fight",
-    disciplines: ["games", "environment"],
+    label: "FishFight",
+    disciplines: ["games"],
     period: "2023 – Present",
-    description: "Ocean conservation web game from 2bit — playful marine stewardship mechanics.",
+    description: "Magical monster fish on an alien sea. Began as a 2bit ocean game, now live on ERGO.games.",
     projectId: "proj-fish-fight",
   },
   {
@@ -548,6 +566,8 @@ export const graphEdges: GraphEdge[] = [
   { id: "e-prod-homeworld", source: "theme-product", target: "exp-node-homeworld", relationship: "managed", connectionNote: "founder & CEO" },
   { id: "e-ops-homeworld", source: "theme-production", target: "exp-node-homeworld", relationship: "managed", connectionNote: "studio operations" },
   { id: "e-mkt-homeworld", source: "theme-marketing", target: "exp-node-homeworld", relationship: "marketed", connectionNote: "brand & marketing" },
+  { id: "e-homeworld-pokepocket", source: "exp-node-homeworld", target: "project-pokepocket", relationship: "managed", connectionNote: "studio product" },
+  { id: "e-homeworld-gardengoods", source: "exp-node-homeworld", target: "project-gardengoods", relationship: "managed", connectionNote: "brand, shop & growing" },
   { id: "e-homeworld-ergo", source: "exp-node-homeworld", target: "project-ergo", relationship: "managed", connectionNote: "studio product" },
   { id: "e-co2t-company", source: "exp-node-co2t", target: "company-co2t", relationship: "managed", connectionNote: "VP Operations" },
   { id: "e-co2t-carbon", source: "company-co2t", target: "project-carbon", relationship: "created", connectionNote: "traceability systems" },
@@ -559,11 +579,11 @@ export const graphEdges: GraphEdge[] = [
   { id: "e-2bit-pause-planets-core", source: "exp-node-2bit-pause", target: "project-planets-core", relationship: "managed", connectionNote: "catalog legacy" },
   { id: "e-company-planets-core", source: "company-2bit", target: "project-planets-core", relationship: "created", connectionNote: "2012–2014 studio" },
 
-  // Games present — ERGO, Fish Fight, ERGnomes (2bit studio projects)
+  // Games present — ERGO, FishFight, ERGnomes (2bit studio projects)
   { id: "e-games-ergo", source: "theme-games", target: "project-ergo", relationship: "led-to", connectionNote: "indie game platform" },
   { id: "e-2bit-ergo", source: "company-2bit", target: "project-ergo", relationship: "led-to", connectionNote: "studio → platform" },
   { id: "e-exp-2bit-ergo", source: "exp-node-2bit", target: "project-ergo", relationship: "created", connectionNote: "platform build" },
-  { id: "e-games-fish-fight", source: "theme-games", target: "project-fish-fight", relationship: "created", connectionNote: "conservation game" },
+  { id: "e-games-fish-fight", source: "theme-games", target: "project-fish-fight", relationship: "created", connectionNote: "monster fish game" },
   { id: "e-2bit-fish-fight", source: "exp-node-2bit", target: "project-fish-fight", relationship: "created", connectionNote: "2bit game" },
   { id: "e-company-fish-fight", source: "company-2bit", target: "project-fish-fight", relationship: "created", connectionNote: "studio catalog" },
   { id: "e-games-ergnomes-proj", source: "theme-games", target: "project-ergnomes", relationship: "created", connectionNote: "NFT ecosystem" },

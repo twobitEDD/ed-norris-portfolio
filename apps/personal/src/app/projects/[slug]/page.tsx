@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import Link from "next/link";
 import { projects, profile } from "@/data";
 import { disciplineColors } from "@/data/types";
@@ -29,6 +30,36 @@ export default async function ProjectPage({ params }: Props) {
           <p className="mt-2 text-lg text-text-secondary">{project.organization}</p>
         )}
         <p className="mt-6 text-lg leading-relaxed text-text-secondary">{project.summary}</p>
+
+        {project.images?.[0] && (
+          <div className="relative mt-8 aspect-[16/10] overflow-hidden rounded-2xl border border-border">
+            <Image
+              src={project.images[0].src}
+              alt={project.images[0].alt}
+              fill
+              className="object-cover object-top"
+              sizes="(max-width: 768px) 100vw, 768px"
+            />
+          </div>
+        )}
+
+        {project.links && project.links.length > 0 && (
+          <ul className="mt-6 flex flex-wrap gap-3">
+            {project.links.map((link) => (
+              <li key={link.url}>
+                <a
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[44px] items-center rounded-full border border-border px-5 text-sm font-semibold transition hover:bg-panel"
+                  style={{ color }}
+                >
+                  {link.label} ↗
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
 
         {project.challenge && (
           <section className="mt-10">

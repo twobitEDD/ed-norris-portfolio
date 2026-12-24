@@ -63,7 +63,7 @@ export function SiteHeader({ name }: { name: string }) {
 
       {open && (
         <nav
-          className="border-t border-border bg-background-raised px-5 py-6 md:hidden"
+          className="border-t border-border bg-screen-panel px-5 py-6 md:hidden"
           aria-label="Mobile"
         >
           <ul className="space-y-4">
