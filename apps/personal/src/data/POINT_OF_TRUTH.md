@@ -5,7 +5,7 @@
 **Legacy package (needs sync):** `packages/career-data/src/career-data.json`.
 
 
-> **Update 2026-12-23 (Edd):** no longer at CO2T; full time at Homeworld Labs. CO2T is **Mar 2024 – 2026** (end month not given), Homeworld Labs is **Founder & CEO, Sep 2026 – Present** (LLC filed 2026-09-18), and availability no longer says "Seeking Opportunities". This replaces the CO2T "present" dates and Prompt 14 below.
+> **Update 2026-12-23 (Edd):** no longer at CO2T; full time at Homeworld Labs. The CO2T VP role (**Mar 2024 – Aug 2026**) and the 2bit Entertainment role (**Apr 2018 – Aug 2026**) both ended the month before the LLC was filed, Homeworld Labs is **Founder & CEO, Sep 2026 – Present** (LLC filed 2026-09-18), and availability no longer says "Seeking Opportunities". This replaces the CO2T "present" dates and Prompt 14 below.
 
 ---
 

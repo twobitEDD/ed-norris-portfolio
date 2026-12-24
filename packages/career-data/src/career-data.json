@@ -50,6 +50,7 @@
       "title": "Planet's Core, Fish Fight, ERGnomes & PokePocket",
       "summary": "Operational indie studio 2012–2014 developing Planet's Core (did not ship), military simulation software at Hatalom Systems (2014), then later catalog releases — Fish Fight, ERGnomes, and PokePocket — alongside agency contracts. Studio paused 2014–2018 for teaching and humanities. Re-established in 2018 as agency-backed software production for Google (via Uncorked), Dell, Washington University, and other clients.",
       "start": "2012",
+      "end": "2026",
       "tags": ["games", "creative-technology", "software"]
     },
     {
@@ -103,8 +104,8 @@
       "type": "company",
       "title": "2bit Entertainment",
       "start": "2012",
-      "end": null,
-      "summary": "Indie game studio (Planet's Core, Fish Fight, ERGnomes, PokePocket) and software production business (2018–present).",
+      "end": "2026",
+      "summary": "Indie game studio (Planet's Core, Fish Fight, ERGnomes, PokePocket) and software production business (2018–2026).",
       "actions": [
         "Founded operational indie studio and developed Planet's Core (2012–2014; did not ship).",
         "Built proprietary military simulation software at Hatalom Systems (2014) as 2bit software production work.",

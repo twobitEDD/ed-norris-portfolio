@@ -117,14 +117,15 @@ export const projects: Project[] = [
     title: "2bit Entertainment",
     organization: "2bit Entertainment",
     startDate: "2012",
-    status: "active",
+    endDate: "2026",
+    status: "completed",
     disciplines: ["games", "marketing"],
     industries: ["entertainment"],
     roles: ["Founder", "Creative Director"],
     skills: ["game design", "creative direction"],
     technologies: ["Flash", "HTML5", "Unity"],
     summary:
-      "Indie game studio (Planet's Core, Fish Fight, ERGnomes, PokePocket) and software production business (2018–present) — games, interactive experiences, and agency-backed client work.",
+      "Indie game studio (Planet's Core, Fish Fight, ERGnomes, PokePocket) and software production business (2018–2026) — games, interactive experiences, and agency-backed client work.",
     challenge:
       "Ship indie games across founder and re-established eras; deliver agency-backed software production for Google, Dell, Washington University, and other clients.",
     approach:
