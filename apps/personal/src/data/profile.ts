@@ -8,22 +8,20 @@ export const profile: Profile = {
   },
   headline: "I love building solutions, for fun and function.",
   summary:
-    "Nearly twenty years experience from Nintendo Wii credits to software leadership. I connect product vision, engineering craft, and creative production to ship tools people actually use — from climate accountability to human-centric design.",
+    "Nearly twenty years experience from Nintendo Wii credits to software leadership. I connect product vision, engineering craft, and creative production to ship tools people actually use — now full time at Homeworld Labs, the studio I founded in Cottage Grove.",
   summaryExtended:
-    "Nearly twenty years experience from Nintendo Wii credits to software leadership — building CO2True carbon platforms and ERGO.games, an online gaming console. I connect product vision, engineering craft, and creative production to ship tools people actually use — from climate accountability to human-centric game design.",
+    "Nearly twenty years experience from Nintendo Wii credits to software leadership — from CO2True carbon platforms to ERGO.games, an online gaming console. I connect product vision, engineering craft, and creative production to ship tools people actually use — now full time at Homeworld Labs, the studio I founded in Cottage Grove.",
   proofStrip: ["Iron Chef Wii", "Family Fun Football", "CO2True"],
   location: "Cottage Grove, Oregon",
   availability:
-    "Seeking Opportunities — Software Leadership, Sustainable Environment Technologies, Creative Technology Solutions",
+    "Full time at Homeworld Labs — taking on brand, marketing, software, and AI systems projects",
   links: [
     { label: "Email", url: "mailto:EddNorris@2bitdev.com" },
+    { label: "Homeworld Labs", url: "https://homeworldlabs.com" },
     { label: "LinkedIn", url: "https://linkedin.com/in/eddnorris" },
     { label: "GitHub", url: "https://github.com/twobitEDD" },
     { label: "2bit Entertainment", url: "https://github.com/twobitENT" },
-    { label: "CO2T.earth", url: "https://co2t.earth" },
-    { label: "CO2True", url: "https://co2true.com" },
     { label: "ERGO.games", url: "https://ergo.games" },
-    { label: "CO2Trust", url: "https://github.com/co2trust-org" },
   ],
   badges: [
     { label: "Software innovator", discipline: "software" },

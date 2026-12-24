@@ -196,7 +196,7 @@ export function WorkScene() {
     focusedPractice?.summary ??
     (activeHash === "games"
       ? "Game platforms, indie studio work, and interactive experiences."
-      : "Environmental systems and creative technology — each with proof, case studies, and a clear hiring path.");
+      : "Environmental systems and creative technology — each with proof and case studies.");
 
   const overviewSections: { id: WorkHash; slideshowId: WorkSlideshowId }[] = [
     { id: "environmental", slideshowId: "environmental" },

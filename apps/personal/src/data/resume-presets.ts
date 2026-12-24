@@ -10,7 +10,7 @@ export const practices: Practice[] = [
     label: "Environmental Practice",
     title: "Environmental Systems & Technology",
     summary:
-      "CO2T.earth biochar, soil stewardship, carbon reporting, and field operations — software and data infrastructure for sustainability programs.",
+      "Software and data infrastructure for sustainability programs — including the biochar, soil stewardship, carbon reporting, and field operations systems I built at CO2T.earth (2024–2026).",
     tagline: "Built from Nature. Backed by Science.",
     tags: ["Biochar", "Soil Stewardship", "Carbon", "CO2T.earth"],
     disciplines: ["environment", "data", "operations"],

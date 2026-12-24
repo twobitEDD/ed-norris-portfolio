@@ -89,7 +89,7 @@ export const environmentalSlides: DisciplineSlide[] = [
     title: "OIBW → CO2T Leadership",
     body: "Started at Oregon Institute for a Better Way building automation and traceability for biochar programs, then scaled the same mission as VP Operations at CO2T — software architecture, product, brand, and operations under one roof.",
     partnerIds: ["co2t"],
-    partnerNotes: ["OIBW 2022–2024", "VP Operations 2024–present"],
+    partnerNotes: ["OIBW 2022–2024", "VP Operations 2024–2026"],
     technologies: ["Automation", "Traceability", "Platform scale", "Operations"],
     links: [{ label: "View case study", href: "/projects/co2t-platform", primary: true }],
     glow: "green",

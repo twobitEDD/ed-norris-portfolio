@@ -72,7 +72,7 @@ export const graphNodes: GraphNode[] = [
     disciplines: ["operations"],
     description: "Field ops, studio management, and environmental logistics — systems that keep sustainability work actually happening.",
     connectionNarrative:
-      "Classroom operations, 2bit studio management, CO2T field logistics — the operational backbone that keeps creative and environmental work on track.",
+      "Classroom operations, 2bit studio management, CO2T field logistics, and now Homeworld Labs — the operational backbone that keeps creative and environmental work on track.",
   },
 
   // —— Supporting practice nodes (environment & data) ——
@@ -81,7 +81,7 @@ export const graphNodes: GraphNode[] = [
     type: "practice",
     label: "Environmental Systems",
     disciplines: ["environment"],
-    description: "Biochar, soil stewardship, carbon programs, and sustainability infrastructure at CO2T.earth.",
+    description: "Biochar, soil stewardship, carbon programs, and sustainability infrastructure — built at Oregon Institute for a Better Way and CO2T.earth.",
     image: co2tBrand.mascot.src,
     imageAlt: co2tBrand.mascot.alt,
   },
@@ -340,7 +340,7 @@ export const graphNodes: GraphNode[] = [
     label: "CO2T.earth",
     subtitle: "VP Operations",
     disciplines: ["environment", "operations", "software"],
-    period: "Mar 2024 – Present",
+    period: "Mar 2024 – 2026",
     experienceId: "exp-co2t-vp",
     description:
       "Software architecture, product design, brand identity, e-commerce, and carbon credit infrastructure for the Soil Additive Business.",
@@ -348,6 +348,21 @@ export const graphNodes: GraphNode[] = [
       "Personally designed the Bigfoot mascot and overall brand from scratch. Built industry-leading e-commerce software integrated with environmental impact tracking and carbon credit issuance at CO2T.earth and CO2True.com.",
     image: co2tBrand.mascot.src,
     imageAlt: "CO2T.earth VP Operations — Bigfoot mascot brand",
+  },
+  {
+    id: "exp-node-homeworld",
+    type: "experience",
+    label: "Homeworld Labs",
+    subtitle: "Founder & CEO",
+    disciplines: ["software", "marketing", "operations"],
+    period: "Sep 2026 – Present",
+    experienceId: "exp-homeworld",
+    description:
+      "My full-time studio in Cottage Grove, Oregon — brand, marketing, software, and AI systems.",
+    connectionNarrative:
+      "Client projects alongside our own products: ERGO.games, PokePocket, and the Big E's Garden Goods storefront.",
+    image: "/career/homeworld-labs.webp",
+    imageAlt: "The Homeworld Labs building in Cottage Grove, Oregon",
   },
 
   // —— Companies & projects ——
@@ -367,7 +382,7 @@ export const graphNodes: GraphNode[] = [
     type: "company",
     label: "CO2T",
     disciplines: ["environment", "operations"],
-    period: "2024 – Present",
+    period: "2024 – 2026",
     description:
       "Founded 2024 — soil additive business, biochar, carbon capture products, e-commerce, and impact tracking at CO2T.earth and CO2True.com.",
     connectionNarrative:
@@ -407,7 +422,7 @@ export const graphNodes: GraphNode[] = [
     type: "project",
     label: "Carbon Tracking",
     disciplines: ["environment", "data"],
-    period: "2022 – Present",
+    period: "2022 – 2026",
     description: "Traceability and reporting for carbon and biochar programs.",
     projectId: "proj-carbon-tracking",
     image: co2tBrand.biocharGuide.src,
@@ -529,6 +544,11 @@ export const graphEdges: GraphEdge[] = [
   { id: "e-env-oibw", source: "practice-environment", target: "exp-node-oibw", relationship: "supports", connectionNote: "Oregon Institute" },
   { id: "e-env-co2t", source: "practice-environment", target: "company-co2t", relationship: "supports", connectionNote: "carbon programs" },
   { id: "e-oibw-co2t", source: "exp-node-oibw", target: "exp-node-co2t", relationship: "led-to", connectionNote: "same mission, bigger scope" },
+  { id: "e-co2t-homeworld", source: "exp-node-co2t", target: "exp-node-homeworld", relationship: "led-to", connectionNote: "own studio, full time" },
+  { id: "e-prod-homeworld", source: "theme-product", target: "exp-node-homeworld", relationship: "managed", connectionNote: "founder & CEO" },
+  { id: "e-ops-homeworld", source: "theme-production", target: "exp-node-homeworld", relationship: "managed", connectionNote: "studio operations" },
+  { id: "e-mkt-homeworld", source: "theme-marketing", target: "exp-node-homeworld", relationship: "marketed", connectionNote: "brand & marketing" },
+  { id: "e-homeworld-ergo", source: "exp-node-homeworld", target: "project-ergo", relationship: "managed", connectionNote: "studio product" },
   { id: "e-co2t-company", source: "exp-node-co2t", target: "company-co2t", relationship: "managed", connectionNote: "VP Operations" },
   { id: "e-co2t-carbon", source: "company-co2t", target: "project-carbon", relationship: "created", connectionNote: "traceability systems" },
   { id: "e-env-carbon", source: "practice-environment", target: "project-carbon", relationship: "built-with", connectionNote: "carbon reporting" },

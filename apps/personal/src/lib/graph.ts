@@ -27,6 +27,7 @@ export const previewGraphNodeIds = [
   "client-google",
   "exp-node-oibw",
   "exp-node-co2t",
+  "exp-node-homeworld",
   "project-ergo",
 ] as const;
 

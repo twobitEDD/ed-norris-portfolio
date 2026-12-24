@@ -73,13 +73,19 @@ export const storyStops: StoryStop[] = [
     nodeId: "theme-production",
     headline: "Production & operations",
     copy:
-      "Classroom operations, studio management, field logistics at CO2T — the operational systems that keep creative and environmental work moving forward.",
+      "Classroom operations, studio management, field logistics at CO2T, and now running Homeworld Labs — the operational systems that keep creative and environmental work moving forward.",
   },
   {
     nodeId: "company-co2t",
     headline: "Environmental technology",
     copy:
-      "Oregon Institute for a Better Way (Sep 2022–Apr 2024), then VP Operations at CO2T.earth (Mar 2024–present). CO2T founded 2024 — carbon, biochar, and marketplace platforms where software, field operations, and sustainability programs meet.",
+      "Oregon Institute for a Better Way (Sep 2022–Apr 2024), then VP Operations at CO2T.earth (2024–2026) — carbon, biochar, and marketplace platforms where software, field operations, and sustainability programs meet.",
+  },
+  {
+    nodeId: "exp-node-homeworld",
+    headline: "Homeworld Labs, full time",
+    copy:
+      "Founded Homeworld Labs in Cottage Grove, Oregon in 2026 — brand, marketing, software, and AI systems for clients, plus our own products, all under one roof.",
   },
   {
     nodeId: "project-ergo",

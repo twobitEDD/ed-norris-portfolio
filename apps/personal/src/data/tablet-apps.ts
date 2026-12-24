@@ -50,7 +50,7 @@ export const tabletApps: TabletApp[] = [
     domain: "Practice",
     tagline: "Built from Nature. Backed by Science.",
     description:
-      "CO2T.earth biochar, soil stewardship, carbon reporting, and field operations — environmental systems with auditable impact.",
+      "Environmental systems with auditable impact — including the biochar, soil stewardship, carbon reporting, and field operations platform I built at CO2T.earth.",
     iconBg: "linear-gradient(145deg, #0a2818 0%, #1a5c3a 45%, #3d9b6a 100%)",
     iconAccent: "#7ee8a8",
     imageSrc: "/brands/co2t/co2t-mascot-welcome.png",
