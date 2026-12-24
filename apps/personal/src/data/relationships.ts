@@ -360,9 +360,9 @@ export const graphNodes: GraphNode[] = [
     description:
       "My full-time studio in Cottage Grove, Oregon — brand, marketing, software, and AI systems.",
     connectionNarrative:
-      "Client projects alongside our own products: ERGO.games, PokePocket, and the Big E's Garden Goods storefront.",
+      "Client projects alongside our own ERGO.games and PokePocket, plus the storefront for Big E's Garden Goods.",
     image: "/career/homeworld-labs.webp",
-    imageAlt: "The Homeworld Labs building in Cottage Grove, Oregon",
+    imageAlt: "The Homeworld Labs studio in Cottage Grove, Oregon",
   },
 
   // —— Companies & projects ——

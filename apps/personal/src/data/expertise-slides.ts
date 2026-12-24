@@ -58,7 +58,7 @@ export const expertiseSlides: ExpertiseSlide[] = [
     id: "consulting",
     eyebrow: "Full time — Founder & CEO",
     title: "Homeworld Labs",
-    body: "The studio I founded in Cottage Grove, Oregon. We build brand, marketing, software, and AI systems for organizations that want bigger impact with less cost and less waste, and we run our own products: ERGO.games, PokePocket, and the Big E's Garden Goods storefront.",
+    body: "The studio I founded in Cottage Grove, Oregon. We build brand, marketing, software, and AI systems for organizations that want bigger impact with less cost and less waste, and we run our own products, ERGO.games and PokePocket, plus the storefront for Big E's Garden Goods.",
     partnerIds: [],
     technologies: ["TypeScript", "React", "Next.js", "AI systems", "Brand design"],
     links: [

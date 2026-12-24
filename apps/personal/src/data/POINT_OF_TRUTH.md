@@ -38,14 +38,14 @@ BBC, Sky, and Culture Code Group were **not found** in the current codebase — 
 | Resume presets | `resume-presets.ts` (5 presets) vs `career-data.json` (3 presets) | Different IDs and labels | `confirmed` — `softwareProductLeadership` default |
 | Practice CTAs | `career-data.json`: `href: "#contact"` | `resume-presets.ts` practices use `/work#environmental` | `confirmed` — synced to resume-presets |
 | Polaroid images | External Unsplash URLs + purple gradients | Not local, not era-specific photos | `placeholder` → migrated to `/career/` |
-| proj-ergo metrics | "12+ games in catalog" | Unverified metric | `needs_review` |
+| proj-ergo metrics | "8 live games" | Counted on ERGO.games, 2026-12-24 | `confirmed` |
 | GitHub links | `twobitEDD`, `twobitENT`, `co2trust-org` | User-confirmed; ERGO repo URL not listed | `confirmed` (personal/org) |
 | LinkedIn URL | `https://linkedin.com/in/eddnorris` | Fetched successfully; matches `experiences.ts` | `confirmed` |
 
 ### LinkedIn verification highlights
 
 - **Name on LinkedIn:** Edd Norris (not Edward)
-- **Current roles:** VP Operations @ CO2T.earth (Mar 2024–Present), Senior Interactive Developer @ 2bit (Apr 2018–Present)
+- **Current roles (as LinkedIn showed them then, now outdated):** VP Operations @ CO2T.earth and Senior Interactive Developer @ 2bit; both ended Aug 2026
 - **Location:** Greater Eugene-Springfield Area; CO2T role lists Cottage Grove, OR
 - **Headline:** "Co-Founder, Technical Designer & Production Specialist; CO2T.earth is building a Sustainable Future"
 

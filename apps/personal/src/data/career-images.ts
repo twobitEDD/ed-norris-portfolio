@@ -62,7 +62,7 @@ export const eraImages: Record<string, CareerImageEntry> = {
   },
   "era-homeworld": {
     src: "/career/homeworld-labs.webp",
-    alt: "The Homeworld Labs building in Cottage Grove, Oregon",
+    alt: "The Homeworld Labs studio in Cottage Grove, Oregon",
     status: "confirmed",
   },
   "era-advisory": {
@@ -111,7 +111,7 @@ export const experienceImages: Record<string, CareerImageEntry> = {
   },
   "exp-homeworld": {
     src: "/career/homeworld-labs.webp",
-    alt: "The Homeworld Labs building in Cottage Grove, Oregon",
+    alt: "The Homeworld Labs studio in Cottage Grove, Oregon",
     status: "confirmed",
   },
   "exp-co2t-vp": {
@@ -144,7 +144,7 @@ export const nodeImages: Record<string, CareerImageEntry> = {
   },
   "exp-node-homeworld": {
     src: "/career/homeworld-labs.webp",
-    alt: "The Homeworld Labs building in Cottage Grove, Oregon",
+    alt: "The Homeworld Labs studio in Cottage Grove, Oregon",
     status: "confirmed",
   },
   "company-co2t": {
@@ -240,12 +240,6 @@ export const contactPolaroidImages: CareerImageEntry[] = [
   {
     src: "/career/contact-oregon.jpg",
     alt: "Sunlit evergreen forest in the Oregon Cascades",
-    status: "confirmed",
-    objectPosition: "center center",
-  },
-  {
-    src: "/career/contact-oregon-original.jpg",
-    alt: "Dense Oregon forest canopy with filtered light",
     status: "confirmed",
     objectPosition: "center center",
   },

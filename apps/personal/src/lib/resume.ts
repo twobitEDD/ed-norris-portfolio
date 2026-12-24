@@ -114,7 +114,13 @@ export function applyPreset(presetId: string): ResumeConfig {
     disciplines: preset.disciplines,
     selectedProjectIds: projects
       .filter((p) => p.disciplines.some((d) => preset.disciplines.includes(d)))
-      .sort((a, b) => (a.resumePriority ?? 99) - (b.resumePriority ?? 99))
+      // Projects in the preset's main discipline come first, then by priority
+      .sort((a, b) => {
+        const lead = preset.disciplines[0];
+        const leadOrder =
+          Number(b.disciplines.includes(lead)) - Number(a.disciplines.includes(lead));
+        return leadOrder || (a.resumePriority ?? 99) - (b.resumePriority ?? 99);
+      })
       .slice(0, preset.pages === 1 ? 2 : preset.pages === 2 ? 4 : 6)
       .map((p) => p.id),
     includeSkills: true,

@@ -72,7 +72,7 @@ export const projects: Project[] = [
     skills: ["brand design", "packaging", "e-commerce", "growing"],
     technologies: ["Next.js", "TypeScript", "Stripe"],
     summary:
-      "Greenhouse-grown sprouts from Creswell, Oregon, packed with the roots still on. I run the day to day: growing, packing, the brand and labels, the online shop, and store sales.",
+      "Greenhouse-grown sprouts from Creswell, Oregon, packed with the roots still on. It is a local partnership, and I run the day to day: growing, packing, the brand and labels, the online shop, and store sales.",
     challenge: "Take a new local greens business from the greenhouse to the kitchen table and the store shelf.",
     approach:
       "One brand across the website, labels, and print, with an online shop for single boxes or Subscribe & Save, and local delivery between Eugene and Cottage Grove.",
@@ -108,7 +108,7 @@ export const projects: Project[] = [
       "Cottage Industry Innovation Hub: free tech sessions for local small businesses, starting January 2027.",
       "A studio blog on our games, tools, and local projects.",
     ],
-    images: [{ src: "/career/homeworld-labs.webp", alt: "The Homeworld Labs building in Cottage Grove, Oregon" }],
+    images: [{ src: "/career/homeworld-labs.webp", alt: "The Homeworld Labs studio in Cottage Grove, Oregon" }],
     links: [
       { label: "HomeworldLabs.com", url: "https://homeworldlabs.com" },
       { label: "Innovation Hub", url: "https://homeworldlabs.com/hub" },

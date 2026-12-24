@@ -278,13 +278,14 @@ export const timelineEras: TimelineEra[] = [
     title: "Homeworld Labs",
     organization: "Founder & CEO · Cottage Grove, Oregon",
     summary:
-      "Full time at the studio I founded — brand, marketing, software, and AI systems for local businesses, alongside our own products: ERGO.games, PokePocket, and the Big E's Garden Goods storefront.",
+      "Full time at the studio I founded — brand, marketing, software, and AI systems for local businesses, alongside our own ERGO.games and PokePocket, and the storefront for Big E's Garden Goods.",
     disciplines: ["software", "marketing", "operations"],
     caption: "Homeworld Labs",
     polaroidGradient: "linear-gradient(160deg, #4a6b42, #1a2e18)",
     detailBody: [
       "Homeworld Labs is where the earlier chapters come together. I founded the studio in Cottage Grove in 2026 and now work there full time.",
-      "We take on brand, marketing, software, and AI systems projects, and we run products of our own. ERGO.games is a game console in your browser with eight live games. PokePocket is a home for card collectors. Big E's Garden Goods sells greenhouse-grown sprouts online and in two local stores.",
+      "We take on brand, marketing, software, and AI systems projects, and we run products of our own. ERGO.games is a game console in your browser with eight live games. PokePocket is a home for card collectors.",
+      "I also grow and sell for Big E's Garden Goods, a local partnership selling greenhouse-grown sprouts online and in two local stores.",
       "In January 2027 we start the Cottage Industry Innovation Hub: free tech sessions for small businesses around Cottage Grove.",
     ],
     highlights: [

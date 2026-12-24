@@ -99,6 +99,7 @@
   color: var(--screen-muted);
 }
 
+.always-dark.border-border,
 .always-dark .border-border {
   border-color: var(--screen-border);
 }
