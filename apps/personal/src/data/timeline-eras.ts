@@ -284,7 +284,7 @@ export const timelineEras: TimelineEra[] = [
     polaroidGradient: "linear-gradient(160deg, #4a6b42, #1a2e18)",
     detailBody: [
       "Homeworld Labs is where the earlier chapters come together. I founded the studio in Cottage Grove in 2026 and now work there full time.",
-      "We take on brand, marketing, software, and AI systems projects, and we run products of our own — ERGO.games for games and human connection, PokePocket for card collectors, and the storefront for Big E's Garden Goods microgreens.",
+      "We take on brand, marketing, software, and AI systems projects, and we run products of our own — ERGO.games for games and human connection, PokePocket, now a home for card collectors, and the storefront for Big E's Garden Goods microgreens.",
     ],
     highlights: [
       "Founder & CEO, full time",
