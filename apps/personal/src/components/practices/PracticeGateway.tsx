@@ -30,7 +30,7 @@ export function PracticeCard({
       whileHover={{ y: -8 }}
       transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
       className={cn(
-        "group relative min-h-[420px] scroll-mt-28 overflow-hidden rounded-3xl border border-border",
+        "always-dark group relative min-h-[420px] scroll-mt-28 overflow-hidden rounded-3xl border border-border",
         practice.offset && "lg:mt-12",
       )}
     >

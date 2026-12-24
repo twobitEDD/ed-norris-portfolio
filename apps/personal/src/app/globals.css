@@ -82,6 +82,27 @@
   color-scheme: dark;
 }
 
+/* Surfaces that stay dark in both modes keep light text */
+.always-dark {
+  --screen-black: #071014;
+  --screen-panel: #101b20;
+  --screen-text: #f0f5f1;
+  --screen-muted: #8fa39b;
+  --screen-border: rgba(255, 255, 255, 0.12);
+
+  color: var(--screen-text);
+  color-scheme: dark;
+}
+
+.always-dark .text-text-secondary,
+.always-dark .text-text-muted {
+  color: var(--screen-muted);
+}
+
+.always-dark .border-border {
+  border-color: var(--screen-border);
+}
+
 @media (min-width: 1024px) {
   :root,
   [data-studio-mode="day"],

@@ -279,11 +279,11 @@ export const careerGraphNodes: CareerGraphNode[] = [
   {
     id: "project-fish-fight",
     kind: "project",
-    label: "Fish Fight",
+    label: "FishFight",
     projectId: "proj-fish-fight",
     showInOverview: true,
     overviewBranchOnly: true,
-    overviewLabel: "Fish Fight",
+    overviewLabel: "FishFight",
     focusSlug: "fish-fight",
     timelineEmployerAliases: [],
   },

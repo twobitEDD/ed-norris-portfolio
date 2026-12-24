@@ -31,7 +31,7 @@ export const storyStops: StoryStop[] = [
     nodeId: "theme-games",
     headline: "Human-centered game design",
     copy:
-      "Credited Wii releases — Iron Chef America: Supreme Cuisine at Black Lantern Studios and Family Fun Football at Seamless Entertainment — plus several casino gambling titles at Rocket Gaming Systems. Founded 2bit Entertainment and developed Planet's Core (2012–2014; did not ship), then Fish Fight, ERGnomes, and PokePocket. Re-established the studio in 2018 as a software production business with the same focus on tight feedback loops, intuitive UX, and shipping under pressure.",
+      "Credited Wii releases — Iron Chef America: Supreme Cuisine at Black Lantern Studios and Family Fun Football at Seamless Entertainment — plus several casino gambling titles at Rocket Gaming Systems. Founded 2bit Entertainment and developed Planet's Core (2012–2014; did not ship), then FishFight, ERGnomes, and PokePocket. Re-established the studio in 2018 as a software production business with the same focus on tight feedback loops, intuitive UX, and shipping under pressure.",
   },
   {
     nodeId: "theme-software",
@@ -55,7 +55,7 @@ export const storyStops: StoryStop[] = [
     nodeId: "company-2bit",
     headline: "Two phases, one studio",
     copy:
-      "2bit Entertainment: operational indie studio developing Planet's Core (2012–2014; did not ship), then Fish Fight, ERGnomes, and PokePocket in the 2018–2026 catalog — re-established in 2018 as a software production business contracting through Nice Touch, Uncorked, and other agencies for Google, Dell, Washington University, and smaller brands.",
+      "2bit Entertainment: operational indie studio developing Planet's Core (2012–2014; did not ship), then FishFight, ERGnomes, and PokePocket in the 2018–2026 catalog — re-established in 2018 as a software production business contracting through Nice Touch, Uncorked, and other agencies for Google, Dell, Washington University, and smaller brands.",
   },
   {
     nodeId: "theme-marketing",
@@ -91,7 +91,7 @@ export const storyStops: StoryStop[] = [
     nodeId: "project-ergo",
     headline: "Human-centered platforms",
     copy:
-      "ERGO.games brings the arc full circle: local/online multiplayer, a game marketplace with a private ownership model — the same commitment to making complex things feel worth people's time.",
+      "ERGO.games brings the arc full circle: a personal game console in the browser, where friends can play together on any screen — the same commitment to making complex things feel worth people's time.",
   },
   {
     nodeId: "person-ed",

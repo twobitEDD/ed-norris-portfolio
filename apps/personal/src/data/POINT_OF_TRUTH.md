@@ -271,6 +271,19 @@ Mapping code: `career-images.ts`
 
 ---
 
+## Current projects (checked against the live sites, 2026-12-24)
+
+| Project | Facts used on the site |
+|---------|------------------------|
+| ERGO.games | Browser game console, 8 live games plus early access demos, no app or account needed |
+| FishFight | Spelled as one word; lives at `ergo.games/play/fishfight` (`fishfight.app` is down) |
+| Planet's Core | Founder-era version did not ship; early demo at `ergo.games/play/planets-core` |
+| PokePocket | Card collecting: scans of the exact card, priced against recent sales; run by Homeworld Labs |
+| Big E's Garden Goods | Sprouts from Creswell, OR; Blackberry Food Co-op and Farmlands Market |
+| Homeworld Labs | Studio site, blog, Innovation Hub (sessions from January 2027), offices rented directly from the building's owner |
+
+---
+
 ## Next steps after answers
 
 1. Apply confirmed values to `experiences.ts`, `profile.ts`, `timeline-eras.ts`, `relationships.ts`, `projects.ts`.

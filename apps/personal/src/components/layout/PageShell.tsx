@@ -18,7 +18,7 @@ export function PageShell({
       >
         Skip to content
       </a>
-      <div className="relative min-h-screen overflow-x-hidden bg-background text-text-primary">
+      <div className="always-dark relative min-h-screen overflow-x-hidden bg-background text-text-primary">
         <NoiseOverlay />
         <GradientOrb className="-left-32 top-0" color="70,199,215" />
         <GradientOrb className="-right-20 top-[30%]" color="103,213,138" size="600px" />
