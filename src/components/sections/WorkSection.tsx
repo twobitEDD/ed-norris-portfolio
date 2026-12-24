@@ -5,8 +5,9 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { Polaroid } from "@/components/physical-ui/Polaroid";
 import { featuredProjects } from "@/data/projects";
+import { site } from "@/data/site";
 
-const rotations = [-4, 2, -2, 3];
+const rotations = [-3, 2, -2, 3, -2, 2];
 
 export function WorkSection() {
   return (
@@ -18,9 +19,16 @@ export function WorkSection() {
           <h2 className="mt-3 font-display text-3xl font-bold text-screen-text sm:text-4xl">
             Platforms, brands, and experiences we&apos;ve shipped
           </h2>
+          <p className="mx-auto mt-4 max-w-xl text-sm text-screen-muted">
+            We now work full time at{" "}
+            <Link href={site.homeworldLabs} target="_blank" className="text-technology underline underline-offset-4">
+              Homeworld Labs
+            </Link>
+            , building ERGO.games, PokePocket, and the storefront for Big E&apos;s Garden Goods.
+          </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
           {featuredProjects.map((project, index) => (
             <motion.article
               key={project.id}
