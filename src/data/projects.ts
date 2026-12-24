@@ -12,6 +12,39 @@ export type Project = {
 /** Featured work — polaroid strip (concept 04) */
 export const featuredProjects: Project[] = [
   {
+    id: "ergo",
+    title: "ERGO.games",
+    category: "Interactive",
+    description:
+      "A personal game console in your browser. Eight live games, no app or account needed, with phones as controllers.",
+    href: "https://ergo.games",
+    gradient: "linear-gradient(160deg, #2a1f4d, #7c5cc7)",
+    imageSrc: "/images/work/ergo.webp",
+    caption: "Game console in your browser",
+  },
+  {
+    id: "pokepocket",
+    title: "PokePocket",
+    category: "Commerce",
+    description:
+      "A home for Pokémon card collectors. Every listing is a scan of the exact card you'll get, priced against recent sales.",
+    href: "https://pokepocket.cards",
+    gradient: "linear-gradient(160deg, #5c0f12, #e5383b)",
+    imageSrc: "/images/work/pokepocket.webp",
+    caption: "Real cards, scanned and priced",
+  },
+  {
+    id: "gardengoods",
+    title: "Big E's Garden Goods",
+    category: "Local food",
+    description:
+      "Greenhouse-grown sprouts from Creswell, Oregon. Brand, labels, online shop, and store sales.",
+    href: "https://gardengoods.food",
+    gradient: "linear-gradient(160deg, #0f3d26, #7fb069)",
+    imageSrc: "/images/work/gardengoods.webp",
+    caption: "Sprouts, brand & online shop",
+  },
+  {
     id: "co2true",
     title: "CO2True Platform",
     category: "Technology",
@@ -21,17 +54,6 @@ export const featuredProjects: Project[] = [
     gradient: "linear-gradient(160deg, #1f4d2e, #3d9b6a)",
     imageSrc: "/images/work/co2true-platform.webp",
     caption: "Environmental intelligence platform",
-  },
-  {
-    id: "ergo",
-    title: "ERGO.games",
-    category: "Interactive",
-    description:
-      "Accessible browser game console with entitlements, catalog systems, and human-centered UX.",
-    href: "https://ergo.games",
-    gradient: "linear-gradient(160deg, #2a1f4d, #7c5cc7)",
-    imageSrc: "/images/work/ergo.jpg",
-    caption: "Console experience design",
   },
   {
     id: "co2t-brand",
@@ -45,15 +67,15 @@ export const featuredProjects: Project[] = [
     caption: "Brand identity & mascot system",
   },
   {
-    id: "fish-fight",
-    title: "Fish Fight",
+    id: "fishfight",
+    title: "FishFight",
     category: "Interactive",
     description:
-      "Ocean conservation web game — accessible mechanics and marine stewardship storytelling.",
-    href: "https://fishfight.app",
+      "Catch, breed, and battle monstrous magical fish on an endless alien sea. Now live on ERGO.games.",
+    href: "https://ergo.games/play/fishfight",
     gradient: "linear-gradient(160deg, #0a3d5c, #2a8fc9)",
-    imageSrc: "/images/work/fish-fight.jpg",
-    caption: "Ocean stewardship game",
+    imageSrc: "/images/work/fishfight.webp",
+    caption: "Monster fish, live on ERGO.games",
   },
 ];
 

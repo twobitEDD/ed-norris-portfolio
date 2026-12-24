@@ -34,6 +34,9 @@ export function EntFooter() {
             <Link href={site.linkedIn} className="chrome-text-muted hover:chrome-text-strong transition">
               LinkedIn
             </Link>
+            <Link href={site.homeworldLabs} className="chrome-text-muted hover:chrome-text-strong transition">
+              Homeworld Labs
+            </Link>
             <Link href="https://2bitdev.com" className="chrome-text-muted hover:chrome-text-strong transition">
               2bitDEV
             </Link>
