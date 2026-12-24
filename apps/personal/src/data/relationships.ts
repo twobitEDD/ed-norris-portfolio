@@ -217,7 +217,7 @@ export const graphNodes: GraphNode[] = [
     label: "2bit Entertainment",
     subtitle: "Senior interactive developer",
     disciplines: ["games", "marketing", "operations"],
-    period: "2018 – Present",
+    period: "2018 – 2026",
     experienceId: "exp-2bit-senior",
     description:
       "Re-established 2bit in 2018 as a software production studio — agency contracting for Google, Dell, Washington University, and more.",
@@ -340,7 +340,7 @@ export const graphNodes: GraphNode[] = [
     label: "CO2T.earth",
     subtitle: "VP Operations",
     disciplines: ["environment", "operations", "software"],
-    period: "Mar 2024 – 2026",
+    period: "Mar 2024 – Aug 2026",
     experienceId: "exp-co2t-vp",
     description:
       "Software architecture, product design, brand identity, e-commerce, and carbon credit infrastructure for the Soil Additive Business.",
@@ -371,7 +371,7 @@ export const graphNodes: GraphNode[] = [
     type: "company",
     label: "2bit Entertainment",
     disciplines: ["games", "marketing"],
-    period: "2012 – 2014 · 2018 – Present",
+    period: "2012 – 2014 · 2018 – 2026",
     description:
       "Indie game studio (Planet's Core, Fish Fight, ERGnomes, PokePocket) and software production business — games, interactive experiences, and agency-backed client work.",
     connectionNarrative:

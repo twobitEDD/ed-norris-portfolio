@@ -55,7 +55,7 @@ export const storyStops: StoryStop[] = [
     nodeId: "company-2bit",
     headline: "Two phases, one studio",
     copy:
-      "2bit Entertainment: operational indie studio developing Planet's Core (2012–2014; did not ship), then Fish Fight, ERGnomes, and PokePocket in the 2018–present catalog — re-established in 2018 as a software production business contracting through Nice Touch, Uncorked, and other agencies for Google, Dell, Washington University, and smaller brands.",
+      "2bit Entertainment: operational indie studio developing Planet's Core (2012–2014; did not ship), then Fish Fight, ERGnomes, and PokePocket in the 2018–2026 catalog — re-established in 2018 as a software production business contracting through Nice Touch, Uncorked, and other agencies for Google, Dell, Washington University, and smaller brands.",
   },
   {
     nodeId: "theme-marketing",

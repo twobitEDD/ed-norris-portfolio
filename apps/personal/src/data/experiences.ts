@@ -22,7 +22,7 @@ export const experiences: Experience[] = [
     id: "exp-co2t-vp",
     title: "Vice President of Operations",
     organization: "CO2T.earth & CO2True",
-    period: { start: "Mar 2024", end: "2026" },
+    period: { start: "Mar 2024", end: "Aug 2026" },
     summary:
       "Led software architecture, product design, brand identity, and operations for CO2T's soil additive and carbon capture business — from Bigfoot mascot brand design to industry-leading e-commerce and carbon credit infrastructure.",
     details: [
@@ -39,7 +39,7 @@ export const experiences: Experience[] = [
     id: "exp-2bit-senior",
     title: "Senior Interactive Developer",
     organization: "2bit Entertainment",
-    period: { start: "Apr 2018" },
+    period: { start: "Apr 2018", end: "Aug 2026" },
     summary:
       "Re-established 2bit in 2018 as a software production studio, delivering contract work through agency partnerships (Nice Touch, Uncorked, and others) for clients including Google, Dell, and Washington University.",
     details: [

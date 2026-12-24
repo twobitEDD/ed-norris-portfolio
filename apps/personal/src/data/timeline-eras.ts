@@ -62,7 +62,7 @@ export const timelineEras: TimelineEra[] = [
   },
   {
     id: "era-2bit",
-    period: "2012–2014 · 2018–Present",
+    period: "2012–2014 · 2018–2026",
     title: "2bit Entertainment",
     organization: "Founder · Indie games · Software production",
     summary:
