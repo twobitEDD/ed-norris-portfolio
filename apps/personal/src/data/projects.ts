@@ -84,7 +84,7 @@ export const projects: Project[] = [
     images: [{ src: "/projects/gardengoods.webp", alt: "GardenGoods.food home page with Big E, the greenhouse, and the metal dinosaurs" }],
     links: [{ label: "GardenGoods.food", url: "https://gardengoods.food" }],
     featured: true,
-    resumePriority: 3,
+    resumePriority: 5,
   },
   {
     id: "proj-homeworld-labs",
@@ -116,7 +116,7 @@ export const projects: Project[] = [
       { label: "Blog", url: "https://homeworldlabs.com/blog" },
     ],
     featured: true,
-    resumePriority: 4,
+    resumePriority: 3,
   },
   {
     id: "proj-co2t-platform",
@@ -159,7 +159,7 @@ export const projects: Project[] = [
       { label: "GitHub", url: "https://github.com/co2trust-org" },
     ],
     featured: true,
-    resumePriority: 5,
+    resumePriority: 4,
   },
   {
     id: "proj-carbon-tracking",
