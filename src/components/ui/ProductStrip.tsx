@@ -7,7 +7,7 @@ import { products } from "@/data/site";
 function ProductsScreen() {
   return (
     <div className="ent-springboard-wallpaper flex h-full flex-col px-4 pb-5 pt-6">
-      <p className="font-mono text-[8px] uppercase tracking-[0.16em] text-white/45">Now at Homeworld Labs</p>
+      <p className="font-mono text-[8px] uppercase tracking-[0.16em] text-white/45">What we run today</p>
       <div className="mt-4 flex flex-1 flex-col justify-center gap-3">
         {products.map((product) => (
           <Link

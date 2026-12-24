@@ -20,7 +20,7 @@ export const site = {
 export const heroHighlights = [
   { label: "Experience", value: "20 yr", detail: "product & environmental systems" },
   { label: "Traceability", value: "Field→Sale", detail: "auditable carbon pipelines" },
-  { label: "Products", value: "3 live", detail: "ERGO.games, PokePocket, GardenGoods" },
+  { label: "Products", value: "2 live", detail: "ERGO.games & PokePocket" },
 ] as const;
 
 /** Example custom apps for the hero tablet — pitched to small-business owners. */
@@ -140,6 +140,6 @@ export const aboutTimeline = [
   {
     period: "Sep 2026 – Present",
     title: "Homeworld Labs",
-    detail: "Our studio in Cottage Grove, Oregon, for brand, marketing, software, and AI systems. Home of ERGO.games, PokePocket, and the GardenGoods storefront.",
+    detail: "Our studio in Cottage Grove, Oregon, for brand, marketing, software, and AI systems. Home of ERGO.games and PokePocket, and builder of the GardenGoods storefront.",
   },
 ] as const;
