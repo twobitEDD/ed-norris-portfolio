@@ -4,14 +4,13 @@
     "headline": "I love building solutions, for fun and function.",
     "summary": "Human-centered software across environment, brands, and education — building technology that puts people first.",
     "location": "Cottage Grove, Oregon",
-    "availability": "Seeking Opportunities — Software Leadership, Sustainable Environment Technologies, Creative Technology Solutions",
+    "availability": "Full time at Homeworld Labs — taking on brand, marketing, software, and AI systems projects",
     "links": [
       { "label": "Email", "url": "mailto:EddNorris@2bitdev.com" },
       { "label": "LinkedIn", "url": "https://linkedin.com/in/eddnorris" },
       { "label": "GitHub", "url": "https://github.com/twobitEDD" },
       { "label": "2bit Entertainment", "url": "https://github.com/twobitENT" },
-      { "label": "CO2T.earth", "url": "https://co2t.earth" },
-      { "label": "CO2Trust", "url": "https://github.com/co2trust-org" }
+      { "label": "Homeworld Labs", "url": "https://homeworldlabs.com" }
     ]
   },
   "practices": [
@@ -19,7 +18,7 @@
       "id": "environmental",
       "kicker": "Practice 01",
       "title": "Environmental Systems & Technology",
-      "summary": "CO2T.earth biochar, soil stewardship, carbon reporting, and field operations — software and data infrastructure for sustainability programs.",
+      "summary": "Software and data infrastructure for sustainability programs — including the biochar, soil stewardship, carbon reporting, and field operations systems I built at CO2T.earth (2024–2026).",
       "tagline": "Built from Nature. Backed by Science.",
       "cta": "Visit environmental practice",
       "href": "/work#environmental",
@@ -75,8 +74,9 @@
       "id": "tl-environmental",
       "era": "Environmental practice",
       "title": "OIBW → CO2T VP Operations",
-      "summary": "Oregon Institute for a Better Way (2022–2024), then VP Operations at CO2T.earth & CO2True.com (Mar 2024–present). Hands-on architecture, product, brand (Bigfoot mascot), e-commerce, and carbon credit infrastructure.",
+      "summary": "Oregon Institute for a Better Way (2022–2024), then VP Operations at CO2T.earth & CO2True.com (2024–2026). Hands-on architecture, product, brand (Bigfoot mascot), e-commerce, and carbon credit infrastructure.",
       "start": "2022",
+      "end": "2026",
       "tags": ["environmental", "operations"]
     },
     {
@@ -85,7 +85,16 @@
       "title": "Cross-disciplinary consulting",
       "summary": "Advisory work on modern and ancient technologies — connecting environmental systems, creative software, legacy infrastructure, and human-centered product practice.",
       "start": "2024",
+      "end": "2026",
       "tags": ["software", "operations", "consulting"]
+    },
+    {
+      "id": "tl-homeworld",
+      "era": "Homeworld Labs",
+      "title": "Founder & CEO, full time",
+      "summary": "Brand, marketing, software, and AI systems studio in Cottage Grove, Oregon — client projects plus ERGO.games, PokePocket, and the Big E's Garden Goods storefront.",
+      "start": "2026",
+      "tags": ["software", "marketing", "operations"]
     }
   ],
   "entries": [
@@ -243,7 +252,7 @@
       "type": "company",
       "title": "CO2T",
       "start": "2024",
-      "end": null,
+      "end": "2026",
       "summary": "Founded 2024 — soil additive business, biochar, carbon capture, e-commerce, brand identity, and impact tracking at CO2T.earth and CO2True.com.",
       "actions": [
         "VP Operations — software architecture, product design, and brand design (Bigfoot mascot) for Soil Additive Business.",
@@ -266,7 +275,7 @@
       "type": "project",
       "title": "CO2T Environmental Platform",
       "start": "2024",
-      "end": null,
+      "end": "2026",
       "summary": "Software architecture, product design, Bigfoot brand identity, e-commerce, and impact tracking for CO2T.earth and CO2True.com.",
       "actions": [
         "Designed Bigfoot mascot and overall brand from scratch.",
@@ -310,7 +319,7 @@
       "type": "project",
       "title": "Carbon Tracking",
       "start": "2022",
-      "end": null,
+      "end": "2026",
       "summary": "Traceability, environmental impact tracking, and carbon credit issuance for biochar and carbon capture programs at CO2T.earth and CO2True.com.",
       "actions": [
         "Built auditable data pipelines from field operations through product sale to credit issuance.",

@@ -4,6 +4,9 @@
 **Authoritative experience list (code):** `experiences.ts` (sourced from [LinkedIn](https://linkedin.com/in/eddnorris)).  
 **Legacy package (needs sync):** `packages/career-data/src/career-data.json`.
 
+
+> **Update 2026-12-23 (Edd):** no longer at CO2T; full time at Homeworld Labs. CO2T is **Mar 2024 – 2026** (end month not given), Homeworld Labs is **Founder & CEO, Sep 2026 – Present** (LLC filed 2026-09-18), and availability no longer says "Seeking Opportunities". This replaces the CO2T "present" dates and Prompt 14 below.
+
 ---
 
 ## Phase 1 Audit Summary (2026-07-14)

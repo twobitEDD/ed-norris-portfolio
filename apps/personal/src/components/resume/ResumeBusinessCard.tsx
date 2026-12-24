@@ -26,7 +26,7 @@ export type ResumeBusinessCardProps = {
 const CARD_SITES = [
   { label: "2bitDEV.com", href: "https://2bitdev.com" },
   { label: "2bitENT.com", href: "https://2bitent.com" },
-  { label: "co2t.earth", href: "https://co2t.earth" },
+  { label: "homeworldlabs.com", href: "https://homeworldlabs.com" },
 ] as const;
 
 const QR_URL = "https://2bitdev.com";

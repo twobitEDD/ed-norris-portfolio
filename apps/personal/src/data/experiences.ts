@@ -3,12 +3,28 @@ import type { Experience } from "./types";
 /** Full career history sourced from LinkedIn (linkedin.com/in/eddnorris). */
 export const experiences: Experience[] = [
   {
+    id: "exp-homeworld",
+    title: "Founder & CEO",
+    organization: "Homeworld Labs",
+    period: { start: "Sep 2026" },
+    summary:
+      "Full time at the studio I founded in Cottage Grove, Oregon — brand, marketing, software, and AI systems for local businesses and our own products.",
+    details: [
+      "Build and run ERGO.games, PokePocket, and the Big E's Garden Goods storefront.",
+      "Take on brand, marketing, software, and AI systems projects for clients, from first brief to launch.",
+    ],
+    disciplines: ["software", "marketing", "operations", "games", "environment"],
+    skills: ["product leadership", "software production", "brand design", "AI systems"],
+    projects: ["proj-ergo", "proj-pokepocket"],
+    featured: true,
+  },
+  {
     id: "exp-co2t-vp",
     title: "Vice President of Operations",
     organization: "CO2T.earth & CO2True",
-    period: { start: "Mar 2024" },
+    period: { start: "Mar 2024", end: "2026" },
     summary:
-      "Hands-on leadership across software architecture, product design, brand identity, and operations for CO2T's soil additive and carbon capture business — from Bigfoot mascot brand design to industry-leading e-commerce and carbon credit infrastructure.",
+      "Led software architecture, product design, brand identity, and operations for CO2T's soil additive and carbon capture business — from Bigfoot mascot brand design to industry-leading e-commerce and carbon credit infrastructure.",
     details: [
       "Designed comprehensive software architecture, product UX, and brand identity for the Soil Additive Business — including Bigfoot character designs and overall visual brand from scratch.",
       "Built bulletproof e-commerce and product sales software from the ground up — integrated biochar and carbon capture product sales into CO2T's environmental impact tracking system.",

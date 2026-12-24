@@ -106,7 +106,7 @@ const OVERVIEW_CLUSTERS: OverviewCluster[] = [
   {
     id: "environment",
     origin: { x: 380, y: 200 },
-    chain: ["exp-node-oibw", "exp-node-co2t", "project-ergo"],
+    chain: ["exp-node-oibw", "exp-node-co2t", "exp-node-homeworld", "project-ergo"],
     axis: "vertical",
     gap: 155,
   },
@@ -254,6 +254,7 @@ const detailSlots: Record<string, { col: number; row: number }> = {
   "exp-node-oibw": { col: -5, row: 5 },
   "exp-node-co2t": { col: -4, row: 6 },
   "company-co2t": { col: -3, row: 7 },
+  "exp-node-homeworld": { col: 1, row: 7 },
 
   // Projects (southeast)
   "project-ergo": { col: 4, row: 5 },

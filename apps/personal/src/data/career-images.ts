@@ -60,6 +60,11 @@ export const eraImages: Record<string, CareerImageEntry> = {
     status: "confirmed",
     objectPosition: "center 20%",
   },
+  "era-homeworld": {
+    src: "/career/homeworld-labs.webp",
+    alt: "The Homeworld Labs building in Cottage Grove, Oregon",
+    status: "confirmed",
+  },
   "era-advisory": {
     ...technologyAdvisoryImage,
     alt: "Technology advisory — cross-disciplinary consulting on modern and legacy systems",
@@ -104,6 +109,11 @@ export const experienceImages: Record<string, CareerImageEntry> = {
     status: "confirmed",
     objectPosition: "left top",
   },
+  "exp-homeworld": {
+    src: "/career/homeworld-labs.webp",
+    alt: "The Homeworld Labs building in Cottage Grove, Oregon",
+    status: "confirmed",
+  },
   "exp-co2t-vp": {
     src: co2tBrand.mascot.src,
     alt: "CO2T.earth VP Operations",
@@ -131,6 +141,11 @@ export const nodeImages: Record<string, CareerImageEntry> = {
     alt: "CO2T.earth VP Operations",
     status: "confirmed",
     objectPosition: "center 20%",
+  },
+  "exp-node-homeworld": {
+    src: "/career/homeworld-labs.webp",
+    alt: "The Homeworld Labs building in Cottage Grove, Oregon",
+    status: "confirmed",
   },
   "company-co2t": {
     src: co2tBrand.mascot.src,

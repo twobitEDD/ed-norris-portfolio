@@ -25,8 +25,8 @@ const footerLinks: FooterLinkItem[] = [
   { label: "Contact", href: "/#contact", hoverClass: "hover:chrome-text" },
   { label: "Work Experience", href: "/#timeline", hoverClass: "hover:chrome-text" },
   {
-    label: "CO2True",
-    href: resolveProfileUrl("co2true.com", "co2true") ?? "https://co2true.com",
+    label: "Homeworld Labs",
+    href: resolveProfileUrl("homeworldlabs.com") ?? "https://homeworldlabs.com",
     external: true,
     hoverClass: "hover:text-environment",
   },

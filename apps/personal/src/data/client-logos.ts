@@ -51,7 +51,7 @@ export const clientLogos: ClientLogo[] = [
   {
     id: "co2t",
     name: "CO2T",
-    context: "VP, environmental platform",
+    context: "VP Operations, 2024–2026",
     display: "text",
     alt: "CO2T",
     url: "https://co2t.earth",

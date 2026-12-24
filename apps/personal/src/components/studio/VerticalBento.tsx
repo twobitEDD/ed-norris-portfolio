@@ -39,8 +39,8 @@ const StudioPhoneApps = dynamic(
 
 const focusItems = [
   "ERGO.games platform",
-  "Carbon tracking infrastructure",
-  "Sustainable agriculture systems",
+  "PokePocket",
+  "Homeworld Labs client projects",
   "Technology that brings people together",
 ];
 
@@ -107,7 +107,7 @@ export function VerticalBento() {
 
                 <div className="flex flex-wrap gap-5 pt-1">
                   <StickyNote color="green" className="max-w-[210px]">
-                    <p className="handwritten text-base leading-snug text-ink">Seeking opportunities.</p>
+                    <p className="handwritten text-base leading-snug text-ink">Now at Homeworld Labs!</p>
                     <p className="handwritten text-sm text-ink-soft">Building what&apos;s next.</p>
                   </StickyNote>
                   <StickyNote color="yellow" className="max-w-[210px]">

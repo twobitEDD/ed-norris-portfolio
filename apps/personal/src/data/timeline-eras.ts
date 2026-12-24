@@ -194,22 +194,22 @@ export const timelineEras: TimelineEra[] = [
   },
   {
     id: "era-environment",
-    period: "2022–Present",
+    period: "2022–2026",
     title: "CO2T / biochar / carbon infrastructure",
     organization: "Oregon Institute for a Better Way · CO2T.earth",
     summary:
-      "Oregon Institute for a Better Way (2022–2024), then VP Operations at CO2T.earth (founded 2024) — software, operations, and product leadership for agriculture, carbon traceability, field operations, and sustainability communication.",
+      "Oregon Institute for a Better Way (2022–2024), then VP Operations at CO2T.earth (2024–2026) — software, operations, and product leadership for agriculture, carbon traceability, field operations, and sustainability communication.",
     disciplines: ["environment", "software", "operations", "data"],
     caption: "CO2T era",
     polaroidGradient: "linear-gradient(160deg, #4a6b42, #1a2e18)",
     detailBody: [
       "At Oregon Institute for a Better Way (2022–2024), built software and automation tools to streamline operations and support data-informed decision-making for environmental programs — the bridge between field work and digital infrastructure.",
-      "As VP of Operations at CO2T.earth (founded 2024), personally led comprehensive software architecture, product design, and brand design for the Soil Additive Business — including Bigfoot character designs and overall visual identity from scratch.",
+      "As VP of Operations at CO2T.earth (2024–2026), personally led comprehensive software architecture, product design, and brand design for the Soil Additive Business — including Bigfoot character designs and overall visual identity from scratch.",
       "Built industry-leading e-commerce and product sales software from the ground up, integrating biochar and carbon capture product sales into CO2T's environmental impact tracking system — infrastructure used for carbon credit issuance and traceability at CO2T.earth and CO2True.com.",
     ],
     highlights: [
       "Software engineer at Oregon Institute for a Better Way (2022–2024)",
-      "VP Operations at CO2T.earth — architecture, product, brand, and ops (2024–Present)",
+      "VP Operations at CO2T.earth — architecture, product, brand, and ops (2024–2026)",
       "Bigfoot mascot and brand design — built from scratch",
       "E-commerce and impact tracking integrated for carbon credit issuance",
       "CO2True.com accreditation and greenhouse-gas reduction action planning",
@@ -239,7 +239,7 @@ export const timelineEras: TimelineEra[] = [
   },
   {
     id: "era-advisory",
-    period: "2024–Present",
+    period: "2024–2026",
     title: "Technology advisory",
     organization: "Independent consulting",
     summary:
@@ -250,14 +250,14 @@ export const timelineEras: TimelineEra[] = [
     detailBody: [
       "Advisory work sits at the intersection of disciplines built over two decades — game-industry shipping discipline, enterprise interactive development, environmental technology operations, and indie product storytelling.",
       "Engagements focus on modern stacks (web platforms, data systems, interactive product) and ancient technologies alike — legacy codebases, archival systems, and long-lived infrastructure that still needs thoughtful stewardship.",
-      "The goal is practical: help teams understand what they have, what to build next, and how to make complex systems learnable for the people who depend on them — active alongside CO2T operations leadership and 2bit studio work.",
+      "The goal is practical: help teams understand what they have, what to build next, and how to make complex systems learnable for the people who depend on them. That work now continues at Homeworld Labs.",
     ],
     highlights: [
       "Cross-disciplinary technology advisory — modern and legacy systems",
       "Environmental, creative, and software practice in one consulting lens",
       "Human-centered product and operations guidance for founders and teams",
       "Bridging game-industry UX discipline with enterprise and field operations",
-      "Active alongside CO2T VP Operations and 2bit studio engagements",
+      "Now continues at Homeworld Labs",
     ],
     employers: ["Independent consulting", "2bit Entertainment"],
     technologies: [
@@ -270,6 +270,35 @@ export const timelineEras: TimelineEra[] = [
     relatedLinks: [
       { label: "Creative work", href: "/work#creative" },
       { label: "Environmental work", href: "/work#environmental" },
+    ],
+  },
+  {
+    id: "era-homeworld",
+    period: "2026–Present",
+    title: "Homeworld Labs",
+    organization: "Founder & CEO · Cottage Grove, Oregon",
+    summary:
+      "Full time at the studio I founded — brand, marketing, software, and AI systems for local businesses, alongside our own products: ERGO.games, PokePocket, and the Big E's Garden Goods storefront.",
+    disciplines: ["software", "marketing", "operations"],
+    caption: "Homeworld Labs",
+    polaroidGradient: "linear-gradient(160deg, #4a6b42, #1a2e18)",
+    detailBody: [
+      "Homeworld Labs is where the earlier chapters come together. I founded the studio in Cottage Grove in 2026 and now work there full time.",
+      "We take on brand, marketing, software, and AI systems projects, and we run products of our own — ERGO.games for games and human connection, PokePocket for card collectors, and the storefront for Big E's Garden Goods microgreens.",
+    ],
+    highlights: [
+      "Founder & CEO, full time",
+      "Brand, marketing, software, and AI systems for clients",
+      "ERGO.games, PokePocket, and the Big E's Garden Goods storefront",
+      "Based in Cottage Grove, Oregon",
+    ],
+    employers: ["Homeworld Labs"],
+    technologies: ["TypeScript", "Next.js", "PostgreSQL", "AI systems", "Brand design"],
+    relatedLinks: [
+      { label: "Homeworld Labs", href: "https://homeworldlabs.com", external: true },
+      { label: "ERGO.games", href: "https://ergo.games", external: true },
+      { label: "PokePocket", href: "https://pokepocket.cards", external: true },
+      { label: "GardenGoods.food", href: "https://gardengoods.food", external: true },
     ],
   },
 ];

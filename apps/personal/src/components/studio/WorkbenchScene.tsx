@@ -13,8 +13,8 @@ import { StudioReveal } from "@/components/studio/StudioReveal";
 
 const focusItems = [
   "ERGO.games platform",
-  "Carbon tracking infrastructure",
-  "Sustainable agriculture systems",
+  "PokePocket",
+  "Homeworld Labs client projects",
   "Technology that brings people together",
 ];
 

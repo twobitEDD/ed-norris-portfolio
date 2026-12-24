@@ -249,6 +249,17 @@ export const careerGraphNodes: CareerGraphNode[] = [
     timelineEmployerAliases: ["CO2T.earth", "CO2True"],
   },
   {
+    id: "exp-node-homeworld",
+    kind: "experience",
+    label: "Homeworld Labs",
+    experienceId: "exp-homeworld",
+    showInOverview: true,
+    overviewOrder: 105,
+    overviewLabel: "Homeworld Labs",
+    focusSlug: "homeworld-labs",
+    timelineEmployerAliases: ["Homeworld Labs"],
+  },
+  {
     id: "company-co2t",
     kind: "company",
     label: "CO2T",
@@ -332,7 +343,8 @@ export const careerGraphEdges: CareerGraphEdge[] = [
 
   // Environmental arc
   { id: "cg-oibw-co2t", source: "exp-node-oibw", target: "exp-node-co2t", type: "employment_sequence", connectionNote: "same mission, bigger scope" },
-  { id: "cg-co2t-ergo", source: "exp-node-co2t", target: "project-ergo", type: "project_at", connectionNote: "advisory & platforms" },
+  { id: "cg-co2t-homeworld", source: "exp-node-co2t", target: "exp-node-homeworld", type: "employment_sequence", connectionNote: "own studio, full time" },
+  { id: "cg-homeworld-ergo", source: "exp-node-homeworld", target: "project-ergo", type: "project_at", connectionNote: "studio product" },
   { id: "cg-2bit-fish-fight", source: "exp-node-2bit", target: "project-fish-fight", type: "project_at", connectionNote: "2bit game" },
   { id: "cg-2bit-ergnomes-proj", source: "exp-node-2bit", target: "project-ergnomes", type: "project_at", connectionNote: "technical design" },
 ];
@@ -358,5 +370,6 @@ export const overviewEdgeNotes: Record<string, string> = {
   "exp-node-uncorked|client-google": "via Uncorked",
   "client-google|exp-node-oibw": "environment pivot",
   "exp-node-oibw|exp-node-co2t": "scaled operations",
-  "exp-node-co2t|project-ergo": "advisory & platforms",
+  "exp-node-co2t|exp-node-homeworld": "own studio, full time",
+  "exp-node-homeworld|project-ergo": "studio product",
 };

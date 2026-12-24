@@ -82,8 +82,8 @@ const pickDiscipline = (id: string) => {
 
 /** Curated highlights for the Norris Studio Work iPad app. */
 export const workAppSlides: WorkAppSlide[] = [
+  fromExpertise(expertiseSlides.find((s) => s.id === "consulting")!),
   fromExpertise(expertiseSlides.find((s) => s.id === "co2true")!),
   pickDiscipline("carbon-tracking"),
   fromExpertise(expertiseSlides.find((s) => s.id === "ergo")!),
-  fromExpertise(expertiseSlides.find((s) => s.id === "consulting")!),
 ];
